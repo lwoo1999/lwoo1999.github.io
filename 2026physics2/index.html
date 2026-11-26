@@ -62,7 +62,7 @@
       table.appendChild(head);
       data.assignments.forEach(function (assignment) {
         var entry = (matches[0].assignments || {})[assignment.id] || {};
-        var status = entry.status === 'submitted' ? '已提交' : entry.status === 'not_submitted' ? '未交' : '待核实';
+        var status = entry.status === 'submitted' ? '已提交' : entry.status === 'not_submitted' ? '未交' : '还没记录';
         var score = '—';
         if (entry.status === 'submitted' && typeof entry.score === 'number' && entry.score >= 0 && entry.score <= 100) {
           score = entry.score + ' 分' + (entry.score_status === 'confirmed' ? '' : '（暂定）');
