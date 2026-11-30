@@ -288,6 +288,12 @@ img { max-width: 100%; display: block; }
   border-radius: 6px;
   transition: all var(--transition);
 }
+.hero-links a img,
+.hero-links a svg {
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+}
 .hero-links a:hover {
   background: var(--color-warm-soft);
   color: var(--color-warm);
@@ -563,6 +569,12 @@ img { max-width: 100%; display: block; }
 .contact-item a,
 .contact-item span:not(.contact-label) {
   color: var(--color-text-mid);
+}
+
+.contact-emails {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
 }
 
 /* ----- Back to Top ----- */
