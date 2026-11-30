@@ -126,10 +126,19 @@ img { max-width: 100%; display: block; }
 }
 
 .nav-brand {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--color-text);
-  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  transition: opacity var(--transition), transform var(--transition);
+}
+.nav-brand:hover {
+  opacity: 0.82;
+  transform: translateY(-1px);
+}
+.nav-brand-logo {
+  display: block;
+  height: 28px;
+  width: auto;
 }
 
 .nav-links {
