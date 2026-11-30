@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /2026physics2/
+
+Sitemap: https://lwoo1999.github.io/sitemap.xml

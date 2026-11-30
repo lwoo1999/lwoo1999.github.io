@@ -1,26 +1,21 @@
 # Liang Wu — Academic Website
 
-Source code for my personal academic website, hosted via **GitHub Pages** at [lwoo1999.github.io](https://lwoo1999.github.io).
+Source code for my personal academic website, hosted via **GitHub Pages** at [lwoo1999.github.io](https://lwoo1999.github.io) (Chinese version at [/zh/](https://lwoo1999.github.io/zh/)).
 
 ## Tech
 
 - Pure HTML, CSS, JavaScript — no frameworks
-- Bilingual (English default / Chinese) with one-click toggle
+- Static bilingual pages (`/` English, `/zh/` Chinese) with `hreflang` and JSON-LD structured data
 - Responsive, mobile-friendly, print-friendly
 
 ## Structure
 
 ```
-index.html          → Single-page site
-css/style.css       → Styles
-js/i18n.js          → Chinese/English translations
-js/main.js          → Language toggle, smooth scroll, nav highlight, mobile menu
-images/photo.jpg    → Profile photo (add yours)
-files/cv.pdf        → Academic CV (add yours)
+index.html          → English homepage
+zh/index.html       → Chinese homepage
+css/style.css       → Shared styles
+js/main.js          → Email assembly, smooth scroll, nav highlight, mobile menu
+images/liang-wu.jpg → Profile photo
+robots.txt          → Crawler rules
+sitemap.xml         → Sitemap with hreflang links
 ```
-
-## Setup
-
-1. Add your profile photo → `images/photo.jpg`
-2. Add your CV PDF → `files/cv.pdf`
-3. Deploy: push to `lwoo1999/lwoo1999.github.io` → enable GitHub Pages
