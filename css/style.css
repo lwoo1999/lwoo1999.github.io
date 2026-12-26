@@ -506,6 +506,11 @@ img { max-width: 100%; display: block; }
   gap: 10px;
   flex-wrap: wrap;
 }
+.pub-link-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: inherit;
+}
 .pub-links a {
   font-family: var(--font-sans);
   display: inline-flex;
@@ -691,6 +696,8 @@ img { max-width: 100%; display: block; }
 
 @media (max-width: 480px) {
   .container { padding: 0 18px; }
+  .pub-link-group { gap: 6px; }
+  .pub-link-group a { padding-inline: clamp(3px, 10vw - 30px, 9px); }
   .hero { padding: calc(var(--nav-height) + 44px) 0 44px; }
   .hero-name { font-size: 2.15rem; }
   body { font-size: 16px; }
