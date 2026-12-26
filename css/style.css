@@ -337,6 +337,11 @@ img { max-width: 100%; display: block; }
   line-height: 1.78;
 }
 
+.about-bio a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .edu-heading {
   font-size: 1.2rem;
   font-weight: 650;
@@ -436,6 +441,7 @@ img { max-width: 100%; display: block; }
 
 .pub-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   margin-bottom: 14px;
